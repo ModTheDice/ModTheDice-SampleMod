@@ -1,0 +1,21 @@
+{
+  "id": "SampleJsonSpark",
+  "rarity": "Normal",
+  "colors": ["Blue"],
+  "mana_cost": ["Blue"],
+  "in_random_pool": true,
+  "effects": [
+    {
+      "effect": "DealDamage",
+      "target": "TargetOpponent",
+      "resolve": "Cast",
+      "numbers": [7]
+    },
+    {
+      "effect": "Draw",
+      "target": "Self",
+      "resolve": "Cast",
+      "numbers": [1]
+    }
+  ]
+}

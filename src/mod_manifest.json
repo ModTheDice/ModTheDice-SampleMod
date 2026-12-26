@@ -1,0 +1,20 @@
+﻿{
+    "id":  "SampleMod",
+    "name":  "ModTheDice Sample Mod",
+    "author":  "ModTheDice",
+    "version":  "0.1.0",
+    "description":  "End-to-end example mod demonstrating [ModInitializer], custom EffectBase, custom RelicBase, JSON card pack, DiceEvents hooks, and zh-Hans/en localization.",
+    "game_version":  "\u003e=1.0.0",
+    "has_dll":  true,
+    "has_bundle":  false,
+    "extra_dlls":  [
+
+                   ],
+    "affects_gameplay":  true,
+    "dependencies":  [
+                         "ModTheDice.Core"
+                     ],
+    "conflicts":  [
+
+                  ]
+}

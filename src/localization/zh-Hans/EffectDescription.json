@@ -1,0 +1,4 @@
+{
+  "SampleDiceStrike": "造成 {Number} 点伤害，获得 {Number1} 点格挡。",
+  "SampleAutoDiceBolt": "造成 {Number} 点伤害并获得 {Number1} 点格挡。"
+}
